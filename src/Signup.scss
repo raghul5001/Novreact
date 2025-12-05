@@ -1,0 +1,15 @@
+.wrap{
+    background-color: aquamarine;
+    height: 100vh;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.wrap-form{
+  display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+}
